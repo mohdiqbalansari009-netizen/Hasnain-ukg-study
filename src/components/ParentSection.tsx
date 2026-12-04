@@ -14,6 +14,7 @@ import { SUBJECTS, TOPICS, getTopicById, getTopicsBySubject } from '../data/curr
 import { AcademicSubjectId, AppRoute, Language, ProgressState } from '../types';
 import { playTapSound } from '../utils/audio';
 import { getLast7DaysLogs, getSubjectCompletionPercent } from '../utils/storage';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface ParentSectionProps {
   progress: ProgressState;
@@ -553,6 +554,11 @@ export function ParentSection({
             >
               {isHi ? 'सेटिंग्स सेव करें' : 'Save Settings'}
             </button>
+            <PWAInstallButton
+              language={progress.language}
+              audioEnabled={progress.audioEnabled}
+              variant="settings"
+            />
             {savedMsg && (
               <span className="text-sm font-bold text-emerald-700 inline-flex items-center gap-1">
                 <CheckCircle2 className="w-4 h-4" />

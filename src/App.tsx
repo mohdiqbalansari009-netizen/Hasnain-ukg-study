@@ -4,6 +4,7 @@ import { DrawingStudio } from './components/DrawingStudio';
 import { HomeScreen } from './components/HomeScreen';
 import { LearningModule } from './components/LearningModule';
 import { BottomNav, TopNav } from './components/Navigation';
+import { OfflineIndicator } from './components/OfflineIndicator';
 import { ParentSection } from './components/ParentSection';
 import { ProgressView } from './components/ProgressView';
 import {
@@ -288,6 +289,8 @@ export default function App() {
           />
         )}
       </main>
+
+      <OfflineIndicator language={progress.language} />
 
       <BottomNav
         route={route}

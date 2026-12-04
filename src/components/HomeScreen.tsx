@@ -3,6 +3,7 @@ import { HERO_MASCOT_IMAGE, SUBJECTS, getTopicsBySubject } from '../data/curricu
 import { AcademicSubjectId, AppRoute, ProgressState } from '../types';
 import { playTapSound, speakText } from '../utils/audio';
 import { getSubjectCompletionPercent, getTodayKey } from '../utils/storage';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface HomeScreenProps {
   progress: ProgressState;
@@ -95,6 +96,12 @@ export function HomeScreen({ progress, onNavigate }: HomeScreenProps) {
                 <Volume2 className="w-5 h-5" />
                 <span>{isHi ? 'सुनें' : 'Listen'}</span>
               </button>
+
+              <PWAInstallButton
+                language={progress.language}
+                audioEnabled={progress.audioEnabled}
+                variant="hero"
+              />
             </div>
           </div>
 
