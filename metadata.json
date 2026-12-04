@@ -1,0 +1,8 @@
+{
+  "name": "My UKG Study - UP Board",
+  "description": "Child-friendly UKG Study App for Uttar Pradesh (UP Board / UP Basic Education) covering Hindi, English, Mathematics, EVS, General Knowledge, Drawing, Quizzes, and Parent Progress Tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
